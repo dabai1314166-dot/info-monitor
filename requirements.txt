@@ -1,0 +1,4 @@
+streamlink>=8.4.0,<9
+requests>=2.32,<3
+PyYAML>=6.0.2,<7
+playwright>=1.45,<2
